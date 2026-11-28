@@ -8,7 +8,9 @@ Elegancka tarta na cieście francuskim z delikatną gruszką i intensywnym serem
 **Czas przygotowania:** ok. 50 minut  
 **Temperatura pieczenia:** 190°C
 
-[![Zdjęcie tarty](./images/tarta_gruszkowa.jpg)](http://whiteplate.com/2010/09/wracajac-z-pracy-kup-ciasto-francoskie/)
+**Źródło:** [White Plate – whiteplate.com](http://whiteplate.com/2010/09/wracajac-z-pracy-kup-ciasto-francuskie/)
+
+[![Zdjęcie tarty](./images/tarta_gruszkowa.jpg)](http://whiteplate.com/2010/09/wracajac-z-pracy-kup-ciasto-francuskie/)
 
 ## Składniki
 

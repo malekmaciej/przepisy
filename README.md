@@ -11,6 +11,7 @@ Zbiór sprawdzonych przepisów kulinarnych pogrupowanych na słodkie i wytrawne.
 | Łatwy i wilgotny amerykański chlebek kukurydziany (Amish Cornbread) | [amish_cornbread.md](amish_cornbread.md) |
 | Chicken Pot Pie (Zapiekanka z Kurczakiem) | [Chicken_Pot_Pie.md](Chicken_Pot_Pie.md) |
 | English muffins z patelni – domowy McMuffin na śniadanie | [English_muffin.md](English_muffin.md) |
+| Köttbullar, czyli klopsiki szwedzkie | [Kottbullar.md](Kottbullar.md) |
 | Shepherd's Pie (Zapiekanka Pasterska) | [Shepherds_Pie.md](Shepherds_Pie.md) |
 | Czosnkowo-serowe bułeczki | [buleczki_czosnkowo_serowe.md](buleczki_czosnkowo_serowe.md) |
 | Miękkie i puszyste bułeczki z szynką i serem | [buleczki_z_szynka_i_serem.md](buleczki_z_szynka_i_serem.md) |
@@ -24,6 +25,7 @@ Zbiór sprawdzonych przepisów kulinarnych pogrupowanych na słodkie i wytrawne.
 | Polędwiczki wieprzowe w sosie własnym | [poledwiczki_wieprzowe_w_sosie_wlasnym.md](poledwiczki_wieprzowe_w_sosie_wlasnym.md) |
 | Polędwiczki z kurczaka w stylu buffalo | [polędwiczki_z_kurczaka_w_stylu_buffalo.md](polędwiczki_z_kurczaka_w_stylu_buffalo.md) |
 | Proteinowe pizzerki | [proteinowe_pizzerki.md](proteinowe_pizzerki.md) |
+| Szarpana wieprzowina | [szarpana_wieprzowina.md](szarpana_wieprzowina.md) |
 | Tarta z gruszką i serem pleśniowym | [tarta_z_gruszka_i_serem_plesniowym.md](tarta_z_gruszka_i_serem_plesniowym.md) |
 
 ---
@@ -45,6 +47,7 @@ Zbiór sprawdzonych przepisów kulinarnych pogrupowanych na słodkie i wytrawne.
 | Pancakes | [pancakes.md](pancakes.md) |
 | Placek Bananowy z Kremem (Banana Cream Pie) | [placek_bananowy_z_kremem.md](placek_bananowy_z_kremem.md) |
 | Popękane kulki cytrynowe | [popekane_kulki_cytrynowe.md](popekane_kulki_cytrynowe.md) |
+| Sernik na zimno z owocami i galaretką | [sernik_na_zimno_z_owocami.md](sernik_na_zimno_z_owocami.md) |
 | Sernikobrownie z malinami | [sernikobrownie_z_malinami.md](sernikobrownie_z_malinami.md) |
 | Szarlotka mojej mamy | [szarlotka.md](szarlotka.md) |
 | Szybkie pierniczki | [szybkie_pierniczki.md](szybkie_pierniczki.md) |
