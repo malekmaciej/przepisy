@@ -4,6 +4,8 @@
 
 Amerykańskie puszyste placuszki. Klasyczne, proste do wykonania, najlepsze na śniadanie lub brunch. Udają się za każdym razem. Do ciasta można wmieszać świeże borówki amerykańskie.
 
+https://mojewypieki.com/drukuj/1018030
+
 **Porcje:** 4 osoby
 
 **Źródło:** Blog Moje Wypieki
