@@ -2,8 +2,8 @@
 SPIS WSZYSTKICH PRZEPISÓW
 ============================================================
 
-Łącznie przepisów: 38
-Data wygenerowania: 1795899320.8597145
+Łącznie przepisów: 46
+Data wygenerowania: 1795900558.0347145
 
 ------------------------------------------------------------
 
@@ -22,104 +22,128 @@ Data wygenerowania: 1795899320.8597145
 5. Łatwy i wilgotny amerykański chlebek kukurydziany (Amish Cornbread)
    Plik: amish_cornbread.md
 
-6. Czosnkowo-serowe bułeczki
+6. Babeczki cytrynowe z puszystym kremem cytrynowym
+   Plik: babeczki_cytrynowe.md
+
+7. Czosnkowo-serowe bułeczki
    Plik: buleczki_czosnkowo_serowe.md
 
-7. Miękkie i puszyste bułeczki z szynką i serem
+8. Miękkie i puszyste bułeczki z szynką i serem
    Plik: buleczki_z_szynka_i_serem.md
 
-8. Cebulaki chrupiące
+9. Cebulaki chrupiące
    Plik: cebulaki.md
 
-9. Chaczapuri adzarskie
+10. Chaczapuri adzarskie
    Plik: chaczapuri_adzarskie.md
 
-10. Ciasteczka z dziurka (Thumbprint Cookies)
+11. Ciasteczka z dziurka (Thumbprint Cookies)
    Plik: ciasteczka_z_drzemem.md
 
-11. Ciasto marchewkowe
+12. Ciasto marchewkowe
    Plik: ciasto_marchewkowe.md
 
-12. Cynamonki
+13. Cynamonki
    Plik: cynamonki.md
 
-13. Najlepsze Cynamonki Ever w stylu słynnego Cinnabon
+14. Najlepsze Cynamonki Ever w stylu słynnego Cinnabon
    Plik: cynamonki_cinnabon.md
 
-14. Drożdżowe Cynamonowe Ciasto – Mistrzostwo Świata
+15. Drożdżowe Cynamonowe Ciasto – Mistrzostwo Świata
    Plik: drozdzowe_cynamonowe_ciasto.md
 
-15. Focaccia Idealna
+16. Dyniowe scones
+   Plik: dyniowe_scones.md
+
+17. Focaccia Idealna
    Plik: focaccia.md
 
-16. Chrupiące gofry wysokobiałkowe
+18. Gofry – lekkie i chrupiące
+   Plik: gofry_lekkie_i_chrupiace.md
+
+19. Chrupiące gofry wysokobiałkowe
    Plik: gofry_wysokobialkowe.md
 
-17. Gulasz wołowy jednogarnkowy
+20. Gulasz wołowy jednogarnkowy
    Plik: gulasz_troche_inny.md
 
-18. Karpatka
+21. Karpatka
    Plik: karpatka.md
 
-19. Szybka i Kremowa Zupa z Kurczakiem w Stylu Chicken Pot Pie
+22. Kawówka
+   Plik: kawowka.md
+
+23. Klasyczny shortbread
+   Plik: klasyczny_shortbread.md
+
+24. Szybka i Kremowa Zupa z Kurczakiem w Stylu Chicken Pot Pie
    Plik: kremowa_zupa_z_kurczakiem.md
 
-20. Kurczak Sezamowy
+25. Kurczak Sezamowy
    Plik: kurczak_sezamowy.md
 
-21. Kutia
+26. Kutia
    Plik: kutia.md
 
-22. Ciasto Lamington
+27. Ciasto Lamington
    Plik: lamington.md
 
-23. Lemon curd 🍋
+28. Lemon curd 🍋
    Plik: lemon_curd.md
 
-24. Lemoniada
+29. Lemoniada
    Plik: lemoniada.md
 
-25. Babeczki lasagne (mufinki)
+30. Babeczki lasagne (mufinki)
    Plik: mini_lasagne.md
 
-26. Pancakes
+31. Pancakes
    Plik: pancakes.md
 
-27. Pancakes klasyczne (Moje Wypieki)
+32. Pancakes klasyczne (Moje Wypieki)
    Plik: pancakes_klasyczne.md
 
-28. Placek Bananowy z Kremem (Banana Cream Pie)
+33. Pierniczki Aganiok
+   Plik: pierniki_aganiok.md
+
+34. Placek Bananowy z Kremem (Banana Cream Pie)
    Plik: placek_bananowy_z_kremem.md
 
-29. Polędwiczki wieprzowe w sosie własnym
+35. Polędwiczki wieprzowe w sosie własnym
    Plik: poledwiczki_wieprzowe_w_sosie_wlasnym.md
 
-30. Poledwiczki z kurczaka w stylu buffalo
+36. Poledwiczki z kurczaka w stylu buffalo
    Plik: polędwiczki_z_kurczaka_w_stylu_buffalo.md
 
-31. Popękane kulki cytrynowe
+37. Popękane kulki cytrynowe
    Plik: popekane_kulki_cytrynowe.md
 
-32. Proteinowe pizzerki
+38. Proteinowe pizzerki
    Plik: proteinowe_pizzerki.md
 
-33. Sernik na zimno z owocami i galaretką
+39. Semifreddo z rabarbarem i wanilią
+   Plik: semifreddo_z_rabarbarem_i_wanilia.md
+
+40. Sernik na zimno z owocami i galaretką
    Plik: sernik_na_zimno_z_owocami.md
 
-34. Sernikobrownie z malinami
+41. Sernikobrownie z malinami
    Plik: sernikobrownie_z_malinami.md
 
-35. Szarlotka mojej mamy
+42. Szarlotka mojej mamy
    Plik: szarlotka.md
 
-36. Szarpana wieprzowina
+43. Szarpana wieprzowina
    Plik: szarpana_wieprzowina.md
 
-37. Szybkie pierniczki
+44. Szybkie pierniczki
    Plik: szybkie_pierniczki.md
 
-38. Tarta z gruszką i serem pleśniowym
+45. Tarta z gruszką i serem pleśniowym
    Plik: tarta_z_gruszka_i_serem_plesniowym.md
 
+46. Tureckie półksiężyce
+   Plik: tureckie_polksiezyce.md
+
 ------------------------------------------------------------
-Koniec spisu (38 przepisów)
+Koniec spisu (46 przepisów)
