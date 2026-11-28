@@ -2,8 +2,8 @@
 SPIS WSZYSTKICH PRZEPISÓW
 ============================================================
 
-Łącznie przepisów: 33
-Data wygenerowania: 1795625121.457278
+Łącznie przepisów: 38
+Data wygenerowania: 1795899320.8597145
 
 ------------------------------------------------------------
 
@@ -13,98 +13,113 @@ Data wygenerowania: 1795625121.457278
 2. English muffins z patelni – domowy McMuffin na śniadanie
    Plik: English_muffin.md
 
-3. Shepherd's Pie (Zapiekanka Pasterska)
+3. Köttbullar, czyli klopsiki szwedzkie
+   Plik: Kottbullar.md
+
+4. Shepherd's Pie (Zapiekanka Pasterska)
    Plik: Shepherds_Pie.md
 
-4. Łatwy i wilgotny amerykański chlebek kukurydziany (Amish Cornbread)
+5. Łatwy i wilgotny amerykański chlebek kukurydziany (Amish Cornbread)
    Plik: amish_cornbread.md
 
-5. Czosnkowo-serowe bułeczki
+6. Czosnkowo-serowe bułeczki
    Plik: buleczki_czosnkowo_serowe.md
 
-6. Miękkie i puszyste bułeczki z szynką i serem
+7. Miękkie i puszyste bułeczki z szynką i serem
    Plik: buleczki_z_szynka_i_serem.md
 
-7. Cebulaki chrupiące
+8. Cebulaki chrupiące
    Plik: cebulaki.md
 
-8. Ciasteczka z dziurka (Thumbprint Cookies)
+9. Chaczapuri adzarskie
+   Plik: chaczapuri_adzarskie.md
+
+10. Ciasteczka z dziurka (Thumbprint Cookies)
    Plik: ciasteczka_z_drzemem.md
 
-9. Ciasto marchewkowe
+11. Ciasto marchewkowe
    Plik: ciasto_marchewkowe.md
 
-10. Cynamonki
+12. Cynamonki
    Plik: cynamonki.md
 
-11. Najlepsze Cynamonki Ever w stylu słynnego Cinnabon
+13. Najlepsze Cynamonki Ever w stylu słynnego Cinnabon
    Plik: cynamonki_cinnabon.md
 
-12. Focaccia Idealna
+14. Drożdżowe Cynamonowe Ciasto – Mistrzostwo Świata
+   Plik: drozdzowe_cynamonowe_ciasto.md
+
+15. Focaccia Idealna
    Plik: focaccia.md
 
-13. Chrupiące gofry wysokobiałkowe
+16. Chrupiące gofry wysokobiałkowe
    Plik: gofry_wysokobialkowe.md
 
-14. Gulasz wołowy jednogarnkowy
+17. Gulasz wołowy jednogarnkowy
    Plik: gulasz_troche_inny.md
 
-15. Karpatka
+18. Karpatka
    Plik: karpatka.md
 
-16. Szybka i Kremowa Zupa z Kurczakiem w Stylu Chicken Pot Pie
+19. Szybka i Kremowa Zupa z Kurczakiem w Stylu Chicken Pot Pie
    Plik: kremowa_zupa_z_kurczakiem.md
 
-17. Kurczak Sezamowy
+20. Kurczak Sezamowy
    Plik: kurczak_sezamowy.md
 
-18. Kutia
+21. Kutia
    Plik: kutia.md
 
-19. Ciasto Lamington
+22. Ciasto Lamington
    Plik: lamington.md
 
-20. Lemon curd 🍋
+23. Lemon curd 🍋
    Plik: lemon_curd.md
 
-21. Lemoniada
+24. Lemoniada
    Plik: lemoniada.md
 
-22. Babeczki lasagne (mufinki)
+25. Babeczki lasagne (mufinki)
    Plik: mini_lasagne.md
 
-23. Pancakes
+26. Pancakes
    Plik: pancakes.md
 
-24. Pancakes klasyczne (Moje Wypieki)
+27. Pancakes klasyczne (Moje Wypieki)
    Plik: pancakes_klasyczne.md
 
-25. Placek Bananowy z Kremem (Banana Cream Pie)
+28. Placek Bananowy z Kremem (Banana Cream Pie)
    Plik: placek_bananowy_z_kremem.md
 
-26. Polędwiczki wieprzowe w sosie własnym
+29. Polędwiczki wieprzowe w sosie własnym
    Plik: poledwiczki_wieprzowe_w_sosie_wlasnym.md
 
-27. Poledwiczki z kurczaka w stylu buffalo
+30. Poledwiczki z kurczaka w stylu buffalo
    Plik: polędwiczki_z_kurczaka_w_stylu_buffalo.md
 
-28. Popękane kulki cytrynowe
+31. Popękane kulki cytrynowe
    Plik: popekane_kulki_cytrynowe.md
 
-29. Proteinowe pizzerki
+32. Proteinowe pizzerki
    Plik: proteinowe_pizzerki.md
 
-30. Sernikobrownie z malinami
+33. Sernik na zimno z owocami i galaretką
+   Plik: sernik_na_zimno_z_owocami.md
+
+34. Sernikobrownie z malinami
    Plik: sernikobrownie_z_malinami.md
 
-31. Szarlotka mojej mamy
+35. Szarlotka mojej mamy
    Plik: szarlotka.md
 
-32. Szybkie pierniczki
+36. Szarpana wieprzowina
+   Plik: szarpana_wieprzowina.md
+
+37. Szybkie pierniczki
    Plik: szybkie_pierniczki.md
 
-33. Tarta z gruszką i serem pleśniowym
+38. Tarta z gruszką i serem pleśniowym
    Plik: tarta_z_gruszka_i_serem_plesniowym.md
 
 ------------------------------------------------------------
-Koniec spisu (33 przepisów)
+Koniec spisu (38 przepisów)
