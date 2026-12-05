@@ -49,6 +49,7 @@ Zbiór sprawdzonych przepisów kulinarnych pogrupowanych na słodkie, wytrawne i
 | Kutia | [kutia.md](kutia.md) |
 | Ciasto Lamington | [lamington.md](lamington.md) |
 | Lemon curd 🍋 | [lemon_curd.md](lemon_curd.md) |
+| Muffiny z borówkami amerykańskimi | [muffiny_z_borowkami_amerykanskimi.md](muffiny_z_borowkami_amerykanskimi.md) |
 | Pancakes | [pancakes.md](pancakes.md) |
 | Pancakes klasyczne (Moje Wypieki) | [pancakes_klasyczne.md](pancakes_klasyczne.md) |
 | Pierniczki Aganiok | [pierniki_aganiok.md](pierniki_aganiok.md) |
