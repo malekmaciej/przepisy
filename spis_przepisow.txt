@@ -2,8 +2,8 @@
 SPIS WSZYSTKICH PRZEPISÓW
 ============================================================
 
-Łącznie przepisów: 46
-Data wygenerowania: 1795900558.0347145
+Łącznie przepisów: 47
+Data wygenerowania: 1796485558.7279274
 
 ------------------------------------------------------------
 
@@ -97,53 +97,56 @@ Data wygenerowania: 1795900558.0347145
 30. Babeczki lasagne (mufinki)
    Plik: mini_lasagne.md
 
-31. Pancakes
+31. Muffiny z borówkami amerykańskimi
+   Plik: muffiny_z_borowkami_amerykanskimi.md
+
+32. Pancakes
    Plik: pancakes.md
 
-32. Pancakes klasyczne (Moje Wypieki)
+33. Pancakes klasyczne (Moje Wypieki)
    Plik: pancakes_klasyczne.md
 
-33. Pierniczki Aganiok
+34. Pierniczki Aganiok
    Plik: pierniki_aganiok.md
 
-34. Placek Bananowy z Kremem (Banana Cream Pie)
+35. Placek Bananowy z Kremem (Banana Cream Pie)
    Plik: placek_bananowy_z_kremem.md
 
-35. Polędwiczki wieprzowe w sosie własnym
+36. Polędwiczki wieprzowe w sosie własnym
    Plik: poledwiczki_wieprzowe_w_sosie_wlasnym.md
 
-36. Poledwiczki z kurczaka w stylu buffalo
+37. Poledwiczki z kurczaka w stylu buffalo
    Plik: polędwiczki_z_kurczaka_w_stylu_buffalo.md
 
-37. Popękane kulki cytrynowe
+38. Popękane kulki cytrynowe
    Plik: popekane_kulki_cytrynowe.md
 
-38. Proteinowe pizzerki
+39. Proteinowe pizzerki
    Plik: proteinowe_pizzerki.md
 
-39. Semifreddo z rabarbarem i wanilią
+40. Semifreddo z rabarbarem i wanilią
    Plik: semifreddo_z_rabarbarem_i_wanilia.md
 
-40. Sernik na zimno z owocami i galaretką
+41. Sernik na zimno z owocami i galaretką
    Plik: sernik_na_zimno_z_owocami.md
 
-41. Sernikobrownie z malinami
+42. Sernikobrownie z malinami
    Plik: sernikobrownie_z_malinami.md
 
-42. Szarlotka mojej mamy
+43. Szarlotka mojej mamy
    Plik: szarlotka.md
 
-43. Szarpana wieprzowina
+44. Szarpana wieprzowina
    Plik: szarpana_wieprzowina.md
 
-44. Szybkie pierniczki
+45. Szybkie pierniczki
    Plik: szybkie_pierniczki.md
 
-45. Tarta z gruszką i serem pleśniowym
+46. Tarta z gruszką i serem pleśniowym
    Plik: tarta_z_gruszka_i_serem_plesniowym.md
 
-46. Tureckie półksiężyce
+47. Tureckie półksiężyce
    Plik: tureckie_polksiezyce.md
 
 ------------------------------------------------------------
-Koniec spisu (46 przepisów)
+Koniec spisu (47 przepisów)
